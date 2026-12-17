@@ -1,0 +1,16 @@
+.DS_Store
+.env
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+node_modules/
+dist/
+.vite/
+
+postgres_data/
+
+# Personal planning notes
+PLAN.md
